@@ -8761,5 +8761,22 @@
   "new": false,
   "available": false,
   "manual": false
+ },
+ {
+  "id": "8a015885-f69b-4fe9-9205-bdb65e21cada",
+  "num": "24491",
+  "name": "Сет (Борщли)",
+  "nUz": "Сет (Борщли)",
+  "nRu": "Сет (Борщли)",
+  "nEn": "Сет (Борщли)",
+  "price": 48000,
+  "category": "Сетлар",
+  "iikoGroup": "Гарден Сет",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
  }
 ]
