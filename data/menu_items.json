@@ -8497,11 +8497,11 @@
   "price": 260000,
   "category": "Assorti taomlar",
   "iikoGroup": "Ассорти на мангале",
-  "photo": null,
+  "photo": "images/fb1e4fe37c394ce496c2cb3e9bef1cbf.jpg",
   "desc": null,
   "popular": false,
   "new": false,
-  "available": false,
+  "available": true,
   "manual": false
  },
  {
