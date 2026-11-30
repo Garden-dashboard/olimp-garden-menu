@@ -64,11 +64,11 @@
   "price": 35000,
   "category": "1-taomlar",
   "iikoGroup": "1-таом",
-  "photo": null,
+  "photo": "images/4088c11ccfce45089a9d6b78c8c2d8b8.jpg",
   "desc": null,
   "popular": false,
   "new": false,
-  "available": false,
+  "available": true,
   "manual": false
  },
  {
