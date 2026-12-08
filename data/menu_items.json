@@ -5214,11 +5214,11 @@
   "price": 40000,
   "category": "Salat",
   "iikoGroup": "Маянез салатлар",
-  "photo": "images/56a6804c9e615527.jpg",
+  "photo": "images/f9dcae465e2745a58d8dc8f0832fde3a.jpg",
   "desc": null,
   "popular": false,
   "new": false,
-  "available": true,
+  "available": false,
   "manual": true
  },
  {
@@ -5420,7 +5420,7 @@
   "price": 35000,
   "category": "Salat",
   "iikoGroup": "Маянез салатлар",
-  "photo": "images/4524d80d6b4c3133.jpg",
+  "photo": "images/2d4a0bf73cc94c44a76bdd3af8598e98.jpg",
   "desc": null,
   "popular": false,
   "new": false,
