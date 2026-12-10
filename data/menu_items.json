@@ -5752,7 +5752,7 @@
   "nUz": "Клубника 1 кг",
   "nRu": "Клубника 1 кг",
   "nEn": "Клубника 1 кг",
-  "price": 90000,
+  "price": 240000,
   "category": "Mevalar",
   "iikoGroup": "Фрукты",
   "photo": null,
@@ -5761,7 +5761,7 @@
   "new": false,
   "available": false,
   "manual": false,
-  "hiddenNoIiko": true
+  "hiddenNoIiko": false
  },
  {
   "id": "803db9a9-ffbc-4718-9498-f8f6629726ec",
