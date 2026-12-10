@@ -8823,11 +8823,12 @@
   "price": 35000,
   "category": "Бариста",
   "iikoGroup": "Бариста дисерт",
-  "photo": null,
+  "photo": "images/f89106b814914efe9d65cd1a5d534a7a.jpg",
   "desc": null,
   "popular": false,
-  "new": false,
-  "available": false,
-  "manual": false
+  "new": true,
+  "available": true,
+  "manual": false,
+  "nameManual": false
  }
 ]
