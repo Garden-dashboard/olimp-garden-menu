@@ -8812,5 +8812,22 @@
   "new": false,
   "available": false,
   "manual": false
+ },
+ {
+  "id": "abc6a217-6e44-47d8-bf3f-bbcbbd372ab5",
+  "num": "24546",
+  "name": "Блинчики роллы 1 порц",
+  "nUz": "Блинчики роллы 1 порц",
+  "nRu": "Блинчики роллы 1 порц",
+  "nEn": "Блинчики роллы 1 порц",
+  "price": 35000,
+  "category": "Бариста",
+  "iikoGroup": "Бариста дисерт",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
  }
 ]
