@@ -8830,5 +8830,22 @@
   "available": true,
   "manual": false,
   "nameManual": false
+ },
+ {
+  "id": "fa07ad7d-60d6-4346-b065-15bd9efe56b4",
+  "num": "24548",
+  "name": "Деревенский салат 1 порц",
+  "nUz": "Деревенский салат 1 порц",
+  "nRu": "Деревенский салат 1 порц",
+  "nEn": "Деревенский салат 1 порц",
+  "price": 55000,
+  "category": "Salat",
+  "iikoGroup": "Сояли салатлар",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
  }
 ]
