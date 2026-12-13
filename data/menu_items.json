@@ -5661,7 +5661,7 @@
  {
   "id": "d071b4a0-8324-45c2-b956-4fa27d38cdbf",
   "num": "23554",
-  "name": "Сетка товуқ 1 порц",
+  "name": "Гарячи Сетка товуқ 1 порц",
   "nUz": "To'rda tovuq, 1 porsiya",
   "nRu": "Курица на решётке, 1 порц",
   "nEn": "Grilled chicken, 1 serving",
@@ -7410,7 +7410,8 @@
   "popular": false,
   "new": false,
   "available": false,
-  "manual": false
+  "manual": false,
+  "hiddenNoIiko": true
  },
  {
   "id": "660fd96a-b17e-4508-bfbe-e18ce9f743e3",
@@ -7427,7 +7428,8 @@
   "popular": false,
   "new": false,
   "available": false,
-  "manual": false
+  "manual": false,
+  "hiddenNoIiko": true
  },
  {
   "id": "86024b60-04ad-42b8-937f-9baefa941cb4",
@@ -8909,6 +8911,23 @@
   "price": 60000,
   "category": "2-taomlar",
   "iikoGroup": "Стейк",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
+ },
+ {
+  "id": "3e098374-1926-457a-a911-335e61f035de",
+  "num": "24562",
+  "name": "Запичоний ролл с курицей 1 порц",
+  "nUz": "Запичоний ролл с курицей 1 порц",
+  "nRu": "Запичоний ролл с курицей 1 порц",
+  "nEn": "Запичоний ролл с курицей 1 порц",
+  "price": 70000,
+  "category": "Assorti taomlar",
+  "iikoGroup": "Суши",
   "photo": null,
   "desc": null,
   "popular": false,
