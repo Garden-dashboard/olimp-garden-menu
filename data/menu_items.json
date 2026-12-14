@@ -8934,5 +8934,39 @@
   "new": false,
   "available": false,
   "manual": false
+ },
+ {
+  "id": "200d4221-d896-4863-b7bc-26ca72b7dcf4",
+  "num": "24563",
+  "name": "Солат Соус Клубника 1 порц",
+  "nUz": "Солат Соус Клубника 1 порц",
+  "nRu": "Солат Соус Клубника 1 порц",
+  "nEn": "Солат Соус Клубника 1 порц",
+  "price": 68000,
+  "category": "Salat",
+  "iikoGroup": "Маянез салатлар",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
+ },
+ {
+  "id": "1f573ae0-ab22-450d-8823-d2551255811e",
+  "num": "24564",
+  "name": "Курица салат 1 порц",
+  "nUz": "Курица салат 1 порц",
+  "nRu": "Курица салат 1 порц",
+  "nEn": "Курица салат 1 порц",
+  "price": 52000,
+  "category": "Salat",
+  "iikoGroup": "Маянез салатлар",
+  "photo": "images/54f482f0cca84740b67d0a6968980f8c.jpg",
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": true,
+  "manual": false
  }
 ]
