@@ -8945,11 +8945,11 @@
   "price": 68000,
   "category": "Salat",
   "iikoGroup": "Маянез салатлар",
-  "photo": null,
+  "photo": "images/57657ca61be145e9b4d05cf0d21b01ac.jpg",
   "desc": null,
   "popular": false,
   "new": false,
-  "available": false,
+  "available": true,
   "manual": false
  },
  {
