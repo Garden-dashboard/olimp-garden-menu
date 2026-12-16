@@ -8280,7 +8280,8 @@
   "available": false,
   "manual": false,
   "nameManual": false,
-  "categoryManual": true
+  "categoryManual": true,
+  "hiddenNoIiko": true
  },
  {
   "id": "19d86ade-f986-4782-9fe0-14aaac9aee60",
@@ -8967,6 +8968,23 @@
   "popular": false,
   "new": false,
   "available": true,
+  "manual": false
+ },
+ {
+  "id": "843d0409-0004-44ae-aeb3-c8d8980a6621",
+  "num": "24569",
+  "name": "Лавлаги витамин салат",
+  "nUz": "Лавлаги витамин салат",
+  "nRu": "Лавлаги витамин салат",
+  "nEn": "Лавлаги витамин салат",
+  "price": 30000,
+  "category": "Salat",
+  "iikoGroup": "Свежый салатлар",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
   "manual": false
  }
 ]
