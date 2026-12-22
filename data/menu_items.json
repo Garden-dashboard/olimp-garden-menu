@@ -8297,7 +8297,7 @@
   "desc": null,
   "popular": false,
   "new": false,
-  "available": false,
+  "available": true,
   "manual": false,
   "nameManual": false,
   "categoryManual": true
@@ -8865,7 +8865,7 @@
   "desc": null,
   "popular": false,
   "new": false,
-  "available": false,
+  "available": true,
   "manual": false
  },
  {
@@ -8882,7 +8882,7 @@
   "desc": null,
   "popular": false,
   "new": false,
-  "available": false,
+  "available": true,
   "manual": false
  },
  {
@@ -8929,11 +8929,11 @@
   "price": 70000,
   "category": "Assorti taomlar",
   "iikoGroup": "Суши",
-  "photo": null,
+  "photo": "images/7857a915ec56430c89116e094568f93c.jpg",
   "desc": null,
   "popular": false,
   "new": false,
-  "available": false,
+  "available": true,
   "manual": false
  },
  {
