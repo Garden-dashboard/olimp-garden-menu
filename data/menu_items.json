@@ -8986,5 +8986,22 @@
   "new": false,
   "available": false,
   "manual": false
+ },
+ {
+  "id": "01927299-6dd6-4a69-93e2-cbede2d54153",
+  "num": "24687",
+  "name": "Полка 1шт",
+  "nUz": "Полка 1шт",
+  "nRu": "Полка 1шт",
+  "nEn": "Полка 1шт",
+  "price": 1500,
+  "category": "Assorti taomlar",
+  "iikoGroup": "Бутка прочее",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
  }
 ]
