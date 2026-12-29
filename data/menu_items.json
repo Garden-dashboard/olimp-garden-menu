@@ -9428,5 +9428,22 @@
   "new": false,
   "available": false,
   "manual": false
+ },
+ {
+  "id": "f5bc4dff-1bac-4b91-bd64-0c36650caba4",
+  "num": "24713",
+  "name": "ПЕРСОНАЛ Шашлык ижжон 1 кг",
+  "nUz": "ПЕРСОНАЛ Шашлык ижжон 1 кг",
+  "nRu": "ПЕРСОНАЛ Шашлык ижжон 1 кг",
+  "nEn": "ПЕРСОНАЛ Шашлык ижжон 1 кг",
+  "price": 100000,
+  "category": "Assorti taomlar",
+  "iikoGroup": "Персонал",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
  }
 ]
