@@ -9445,5 +9445,39 @@
   "new": false,
   "available": false,
   "manual": false
+ },
+ {
+  "id": "33e7971c-a836-48c1-bcb2-4595073dce51",
+  "num": "24716",
+  "name": "ПЕРСОНАЛ ФРАНСУЗКИЙ САЛАТ 1 КГ",
+  "nUz": "ПЕРСОНАЛ ФРАНСУЗКИЙ САЛАТ 1 КГ",
+  "nRu": "ПЕРСОНАЛ ФРАНСУЗКИЙ САЛАТ 1 КГ",
+  "nEn": "ПЕРСОНАЛ ФРАНСУЗКИЙ САЛАТ 1 КГ",
+  "price": 80000,
+  "category": "Assorti taomlar",
+  "iikoGroup": "Персонал",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
+ },
+ {
+  "id": "e4c20bcd-fcc9-455e-93a9-1d1c9069018f",
+  "num": "24717",
+  "name": "ПЕРСОНАЛ ОЛИМП САЛАТ 1 КГ",
+  "nUz": "ПЕРСОНАЛ ОЛИМП САЛАТ 1 КГ",
+  "nRu": "ПЕРСОНАЛ ОЛИМП САЛАТ 1 КГ",
+  "nEn": "ПЕРСОНАЛ ОЛИМП САЛАТ 1 КГ",
+  "price": 140000,
+  "category": "Assorti taomlar",
+  "iikoGroup": "Персонал",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
  }
 ]
