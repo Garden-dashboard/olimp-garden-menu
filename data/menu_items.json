@@ -9479,5 +9479,22 @@
   "new": false,
   "available": false,
   "manual": false
+ },
+ {
+  "id": "8b38360c-cd7d-4298-a84f-6f98cdb355b1",
+  "num": "24718",
+  "name": "Полкали Шашлык ижжон 1 кг",
+  "nUz": "Полкали Шашлык ижжон 1 кг",
+  "nRu": "Полкали Шашлык ижжон 1 кг",
+  "nEn": "Полкали Шашлык ижжон 1 кг",
+  "price": 150000,
+  "category": "Shashliklar",
+  "iikoGroup": "Мариновка",
+  "photo": null,
+  "desc": null,
+  "popular": false,
+  "new": false,
+  "available": false,
+  "manual": false
  }
 ]
